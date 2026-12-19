@@ -1,0 +1,7 @@
+opencv-python
+mediapipe==0.10.21
+SpeechRecognition
+pywin32
+ollama
+ddgs
+protobuf==4.25.3
